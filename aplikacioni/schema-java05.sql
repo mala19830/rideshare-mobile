@@ -12,7 +12,5 @@ ON CONFLICT (github_id) DO NOTHING;
 
 UPDATE udhetimet SET shofer_id = 'DEMO-SHOFER-2' WHERE id = '1' AND shofer_id IS NULL;
 
--- GitHub ID u verifikua nga sesioni real i Alajdin Fetahit.
-UPDATE profilet SET roli = 'shofer' WHERE github_id = '189488131';
-UPDATE udhetimet SET shofer_id = '189488131'
-WHERE id = '2' AND EXISTS (SELECT 1 FROM profilet WHERE github_id = '189488131');
+-- Për të caktuar shoferin e udhëtimit 2, ndiqni hapin 6 në AUTH_SETUP.md
+-- me ID-në që shfaq paneli pas hyrjes në GitHub.
